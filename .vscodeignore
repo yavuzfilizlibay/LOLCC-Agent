@@ -1,0 +1,7 @@
+.changeset/**
+testing-platform/**
+tests/**
+.env.example
+.tool-versions
+.worktreeinclude
+*.original
